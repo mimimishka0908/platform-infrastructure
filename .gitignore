@@ -1,0 +1,10 @@
+.DS_Store
+*.bak
+*.backup
+.env
+.env.*
+*.tfstate
+*.tfstate.*
+kubeconfig
+admin.conf
+secrets/
